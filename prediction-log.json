@@ -17752,7 +17752,7 @@
     },
     {
       "date": "2026-05-19",
-      "predictedAt": "2026-12-04T12:15:56.247Z",
+      "predictedAt": "2026-12-04T16:40:47.073Z",
       "version": "v9.6",
       "games": [
         {
@@ -17763,11 +17763,11 @@
           "awaySP": "테일러",
           "homeSP": "최민석",
           "predWinner": "NC",
-          "predHomePct": 40.2,
-          "predAwayPct": 56.6,
-          "avgHome": 3.4,
-          "avgAway": 4.7,
-          "confidence": "★★",
+          "predHomePct": 42.2,
+          "predAwayPct": 54.8,
+          "avgHome": 3.3,
+          "avgAway": 4.5,
+          "confidence": "★",
           "factors": {
             "homeRating": 41,
             "awayRating": 40,
@@ -17820,7 +17820,7 @@
                 "desc": "두산 ? / NC ?"
               }
             ],
-            "narrative": "잠실야구장 홈 구장 효과가 NC에게 유리."
+            "narrative": "잠실야구장 홈 구장 효과가 NC에게 유리. 박빙으로 이변 가능."
           },
           "actualHome": null,
           "actualAway": null,
@@ -17834,8 +17834,8 @@
           "awaySP": "톨허스트",
           "homeSP": "올러",
           "predWinner": "KIA",
-          "predHomePct": 53.5,
-          "predAwayPct": 44.9,
+          "predHomePct": 54.1,
+          "predAwayPct": 43.4,
           "avgHome": 4.4,
           "avgAway": 4,
           "confidence": "★",
@@ -17905,10 +17905,10 @@
           "awaySP": "타케다",
           "homeSP": "박정훈",
           "predWinner": "SSG",
-          "predHomePct": 48.1,
-          "predAwayPct": 49.2,
-          "avgHome": 3.7,
-          "avgAway": 3.9,
+          "predHomePct": 47.8,
+          "predAwayPct": 49.1,
+          "avgHome": 3.5,
+          "avgAway": 4,
           "confidence": "★",
           "factors": {
             "homeRating": 40,
@@ -17976,8 +17976,8 @@
           "awaySP": "비슬리",
           "homeSP": "에르난데스",
           "predWinner": "롯데",
-          "predHomePct": 48.2,
-          "predAwayPct": 50.1,
+          "predHomePct": 48,
+          "predAwayPct": 49.2,
           "avgHome": 5.2,
           "avgAway": 5.3,
           "confidence": "★",
@@ -18047,9 +18047,9 @@
           "awaySP": "보쉴리",
           "homeSP": "원태인",
           "predWinner": "KT",
-          "predHomePct": 46,
-          "predAwayPct": 52.4,
-          "avgHome": 4.5,
+          "predHomePct": 48.1,
+          "predAwayPct": 50.9,
+          "avgHome": 4.6,
           "avgAway": 5.2,
           "confidence": "★",
           "factors": {
